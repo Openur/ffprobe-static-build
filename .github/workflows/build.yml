@@ -270,7 +270,7 @@ jobs:
           echo "PROCESSOR_COUNT=${PROCESSOR_COUNT}" >> "${GITHUB_OUTPUT}"
 
       - name: Build
-        uses: vmactions/freebsd-vm@6039daf7922cbb2e6f15e364505b13e777a06c45 # v1.6.2
+        uses: vmactions/freebsd-vm@c988f98e3e04e1964deb98d515dcecb3ab6bee60 # v1.6.3
         if: ${{ !startsWith(matrix.architecture, 'arm') || inputs.build_freebsd_arm }}
         with:
           release: 14.5
